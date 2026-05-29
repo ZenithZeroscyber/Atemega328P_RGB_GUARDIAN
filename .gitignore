@@ -1,0 +1,17 @@
+# Các file build và file tạm của CodeVisionAVR
+*.obj
+*.lst
+*.map
+*.unp
+*.vec
+*.eep
+*.rom
+*.bak
+*.txt
+*.hci
+*.lbl
+*.hc
+
+# Bỏ qua thư mục build tự sinh nếu có
+/List/
+/Obj/
